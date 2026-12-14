@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Zug Addon
+## Notes: Zug and the Zugs addon
+## Author: sephh
+## Version: 1.0.0
+## SavedVariablesPerCharacter: ZugAddonCharacterDB
+ZugAddon.lua

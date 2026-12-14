@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/DomenikIrrgang/wowlua/main/schema/wowlua-0.1.json",
+  "package": {
+    "name": "zug-addon",
+    "version": "1.0.0",
+    "authors": [
+      "sephh"
+    ],
+    "wowlua": "^0.13"
+  },
+  "addon": {
+    "title": "Zug Addon",
+    "notes": "Zug and the Zugs addon",
+    "saved-variables-per-character": [
+      "ZugAddonCharacterDB"
+    ]
+  },
+  "flavors": {
+    "camelot": {}
+  },
+  "build": {
+    "load-order": [
+      "src/ZugAddon.lua"
+    ]
+  }
+}
